@@ -1,0 +1,15 @@
+{
+	"name": "df-Azure-spotify-rg",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0bff4208-d152-4fc4-8766-87303b8d6d20",
+		"tenantId": "9e0f140c-3d27-4267-a38f-a3204518d290"
+	}
+}
